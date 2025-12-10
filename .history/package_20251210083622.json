@@ -1,0 +1,18 @@
+{
+  "name": "practicatopicosespecialesdeprogramacion",
+  "version": "1.0.0",
+  "description": "Descripcion",
+  "main": "index.js",
+  "scripts": {
+    "test": "com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "despues lo pongo"
+  },
+  "keywords": [
+    "ok"
+  ],
+  "author": "juangsanchezp",
+  "license": "ISC"
+}

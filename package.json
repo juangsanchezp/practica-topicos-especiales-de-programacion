@@ -1,0 +1,26 @@
+{
+  "name": "practicatopicosespecialesdeprogramacion",
+  "version": "1.0.0",
+  "description": "Descripcion",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "com",
+    "start": " node src/index.js "
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/juangsanchezp/practica-topicos-especiales-de-programacion.git"
+  },
+  "keywords": [
+    "ok"
+  ],
+  "author": "juangsanchezp",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "mongoose": "^9.0.1"
+  }
+}
